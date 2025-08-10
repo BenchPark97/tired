@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+\n
+html { scroll-behavior: smooth; }
+::selection { background: rgba(2,132,199,.18); }
